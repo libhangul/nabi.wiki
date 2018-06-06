@@ -1,3 +1,4 @@
+![Nabi Logo](https://github.com/libhangul/nabi/raw/master/nabi.png)
 # Nabi - The Easy Hangul XIM
 
 이제는 사용을 추천하지 않는 XIM 입니다.
